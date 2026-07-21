@@ -73,7 +73,7 @@ This project helped me learn:
 ## 📁 Repository Structure
 
 ```text
-Attendance-and-Payroll-Dashboard/
+employee-attendance-payroll-dashboard/
 │
 ├── attendance_dashboard.pbix
 ├── dashboard.JPG
